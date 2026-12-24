@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
 <title>Site Admin</title>
 <link rel="stylesheet" href="style.css">
 <style>
@@ -24,15 +25,15 @@ input:focus,textarea:focus,select:focus{outline:2px solid #b5174d33;border-color
 .blk>h3{margin:0 0 12px;font-size:18px}
 .fld{margin:10px 0}.fld label{display:block;font-size:13px;font-weight:700;color:#5b6475;margin-bottom:3px}
 .row{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0;background:#fcfaf6}
-.row .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.row .acts{display:flex;gap:6px;margin-top:8px;justify-content:flex-end;align-items:center}.row .acts span{margin-right:auto;font-size:12px;color:#888}
+details.row summary{cursor:pointer;font-weight:600;color:#14213d;list-style:none;display:flex;gap:6px;padding:2px 0}details.row summary::-webkit-details-marker{display:none}details.row summary:before{content:"▸";color:#b5174d}details.row[open] summary:before{content:"▾"}details.row summary span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rb{margin-top:10px}.ad-btn.dirty{box-shadow:0 0 0 3px #ffd98a}.row .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.row .acts{display:flex;gap:6px;margin-top:8px;justify-content:flex-end;align-items:center}
 #msg{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#14213d;color:#fff;padding:12px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);display:none;z-index:99;max-width:90%}
 #msg.err{background:#a01616}
 .note{font-size:14px;color:#5b6475}
 </style></head><body>
 <div id="loginView" class="login" style="display:none">
 <h2>Admin sign-in</h2>
-<p class="note">Sign in with a GitHub access token. The token stays in this browser only and is sent only to GitHub.</p>
+<p class="note">Sign in with a GitHub access token. The token stays in this browser only and is sent only to GitHub. By default it is forgotten when you close the tab.</p>
 <p><b>One-time setup (about 2 minutes):</b></p>
 <ol>
 <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub &rarr; New fine-grained token</a>.</li>
@@ -41,15 +42,15 @@ input:focus,textarea:focus,select:focus{outline:2px solid #b5174d33;border-color
 <li>Permissions &rarr; Repository permissions &rarr; <b>Contents: Read and write</b>.</li>
 <li>Generate the token and paste it below.</li>
 </ol>
-<div class="fld"><label>GitHub token</label><input type="password" id="tok" placeholder="github_pat_..." autocomplete="off"></div>
-<label class="note"><input type="checkbox" id="rem" checked> Remember me on this device</label>
+<div class="fld"><label for="tok">GitHub token</label><input type="password" id="tok" placeholder="github_pat_..." autocomplete="off"></div>
+<label class="note"><input type="checkbox" id="rem"> Keep me signed in on this device (only on a computer only you use)</label>
 <p><button class="ad-btn pri" id="loginBtn">Sign in</button></p>
 <p class="note" id="loginErr" style="color:#a01616"></p>
 </div>
 <div id="appView" style="display:none">
-<div class="ad-top"><div class="container"><h1>Site Admin</h1><a href="index.html" target="_blank">View site</a><button class="ad-btn" id="logout">Sign out</button><button class="ad-btn pri" id="save">Save changes</button></div></div>
+<div class="ad-top"><div class="container"><h1>Site Admin</h1><a href="index.html" target="_blank">View site</a><button class="ad-btn" id="discard" style="display:none">Discard changes</button><button class="ad-btn" id="logout">Sign out</button><button class="ad-btn pri" id="save">Save changes</button></div></div>
 <div class="container"><div class="tabs" id="tabs"></div><div id="panel"></div>
-<p class="note">Saving publishes your changes to GitHub. The live site updates about a minute later.</p></div>
+<p class="note">Tip: press Ctrl+S to save. Saving publishes your changes to GitHub. The live site updates about a minute later.</p></div>
 </div>
 <div id="msg"></div>
 <script src="admin.js"></script>

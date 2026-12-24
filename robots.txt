@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Sitemap: https://dinakaran-s.github.io/sountharajan-portfolio/sitemap.xml

@@ -505,5 +505,86 @@
    "venue": "IIT Madras and IGCAR"
   }
  ],
- "talks_note": "36 guest lectures delivered since 2013."
+ "talks_note": "36 guest lectures delivered since 2013.",
+ "site": {
+  "url": "https://dinakaran-s.github.io/sountharajan-portfolio/",
+  "description": "Academic homepage of Dr. Sountharrajan S, Professor of Computer Science and Engineering at Amrita Vishwa Vidyapeetham, Chennai. Research in Artificial Intelligence, Data Science, Cloud Computing and Quantum Computing."
+ },
+ "home_about": "Professor of Computer Science and Engineering at Amrita School of Computing, Chennai, with over 20 years of teaching and research in Artificial Intelligence, Data Science, Cloud Computing and Quantum Computing & Algorithms. Author of 6 Scopus-indexed books and 47 journal papers, and supervisor of 12 Ph.D. scholars.",
+ "objective": "To contribute effectively as a faculty member by integrating my expertise in Artificial Intelligence, Data Science and Quantum Computing & Algorithms toward high-quality teaching, impactful research, and collaborative project development. I aim to support institutional growth through academic excellence, laboratory development, funded research, industry-institute interactions, and student mentoring, while advancing interdisciplinary knowledge relevant to emerging engineering domains.",
+ "strengths": [
+  "Strong motivation toward research, innovation and continuous upskilling, especially in AI, ML and Quantum Computing.",
+  "Highly responsible, organised and self-driven, with a proven record of meeting academic and research milestones.",
+  "Positive, collaborative and student-centric approach to teaching, mentoring and project supervision.",
+  "Ability to adapt quickly to emerging technologies, interdisciplinary environments and institutional academic requirements.",
+  "Commitment to laboratory development, funded research, consultancy and industry–institute interactions."
+ ],
+ "workshops": [
+  {
+   "title": "Introduction to Design of Algorithms (MHRD–ISTE funded)",
+   "type": "Workshop",
+   "duration": "5 days",
+   "date": "24–30 May 2015"
+  },
+  {
+   "title": "Data Science and Big Data Analytics (AICTE)",
+   "type": "FDP",
+   "duration": "2 weeks",
+   "date": "6–19 Nov 2017"
+  },
+  {
+   "title": "Cyber Security and Medical Devices for Healthcare (ICMR sponsored)",
+   "type": "Workshop",
+   "duration": "2 days",
+   "date": "22–23 Dec 2017"
+  },
+  {
+   "title": "Cyber Security: Malware Threats & Ethical Hacking",
+   "type": "National training programme",
+   "duration": "5 days",
+   "date": "12–16 Sep 2018"
+  },
+  {
+   "title": "FDP101.X Foundation Program on ICT Tools (IIT Bombay)",
+   "type": "FDP",
+   "duration": "3 weeks",
+   "date": "Aug–Nov 2018"
+  },
+  {
+   "title": "FDP201.X Pedagogy for Online and Blended Teaching-Learning (IIT Bombay)",
+   "type": "FDP",
+   "duration": "4 weeks",
+   "date": "Aug–Nov 2018"
+  },
+  {
+   "title": "Artificial Intelligence Using Python",
+   "type": "National workshop",
+   "duration": "3 days",
+   "date": "20–22 Sep 2019"
+  },
+  {
+   "title": "AI Conclave'21, VIT Bhopal",
+   "type": "Conclave",
+   "duration": "2 days",
+   "date": "23–24 Feb 2021"
+  },
+  {
+   "title": "AI for Next Generation Industrial Cyber Physical Systems (ATAL AICTE)",
+   "type": "FDP",
+   "duration": "6 days",
+   "date": "18–23 Nov 2023"
+  },
+  {
+   "title": "Quantum AI and HPC for Industrial Digital Twins Applications (ATAL AICTE)",
+   "type": "FDP",
+   "duration": "6 days",
+   "date": "9–13 Sep 2024"
+  },
+  {
+   "title": "HPC and Quantum Technology for Next-Generation Smart Cities & Intelligent Mobility (VAANI AICTE)",
+   "type": "FDP",
+   "duration": "3 days",
+   "date": "23–25 Sep 2025"
+  }
+ ]
 }
