@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Site Admin</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{padding-top:0}
+.ad-top{background:linear-gradient(120deg,#0b1430,#16244f 55%,#3d1a3a);color:#fff;padding:18px 0;position:sticky;top:0;z-index:50;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.ad-top .container{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.ad-top h1{margin:0;font-size:22px;color:#fff;flex:1}
+.ad-top a{color:#ffd98a}
+.ad-btn{border:0;border-radius:999px;padding:9px 20px;font:600 14px "Segoe UI",Arial,sans-serif;cursor:pointer;background:#fff;color:#14213d}
+.ad-btn.pri{background:#b5174d;color:#fff}.ad-btn.pri:hover{background:#8f1039}.ad-btn.sm{padding:4px 12px;font-size:13px;background:#eee}.ad-btn.del{background:#fde4e4;color:#a01616}
+.ad-btn:disabled{opacity:.5;cursor:wait}
+.login{max-width:560px;margin:60px auto;background:#fff;border-radius:16px;padding:30px;box-shadow:0 14px 36px rgba(20,33,61,.15)}
+.login h2{margin-top:0;border:0;padding:0}
+.login ol{padding-left:20px;font-size:15px;color:#444}
+input[type=text],input[type=password],textarea,select{width:100%;font:15px "Segoe UI",Arial,sans-serif;padding:8px 10px;border:1px solid #cfc8b8;border-radius:8px;background:#fff}
+textarea{min-height:64px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid #b5174d33;border-color:#b5174d}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 8px}
+.tabs button{border:0;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font:600 14px "Segoe UI",Arial,sans-serif;cursor:pointer;color:#14213d}
+.tabs button.on{background:#14213d;color:#fff}
+.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0;box-shadow:0 2px 8px rgba(20,33,61,.06)}
+.blk>h3{margin:0 0 12px;font-size:18px}
+.fld{margin:10px 0}.fld label{display:block;font-size:13px;font-weight:700;color:#5b6475;margin-bottom:3px}
+.row{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0;background:#fcfaf6}
+.row .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.row .acts{display:flex;gap:6px;margin-top:8px;justify-content:flex-end;align-items:center}.row .acts span{margin-right:auto;font-size:12px;color:#888}
+#msg{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#14213d;color:#fff;padding:12px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);display:none;z-index:99;max-width:90%}
+#msg.err{background:#a01616}
+.note{font-size:14px;color:#5b6475}
+</style></head><body>
+<div id="loginView" class="login" style="display:none">
+<h2>Admin sign-in</h2>
+<p class="note">Sign in with a GitHub access token. The token stays in this browser only and is sent only to GitHub.</p>
+<p><b>One-time setup (about 2 minutes):</b></p>
+<ol>
+<li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub &rarr; New fine-grained token</a>.</li>
+<li>Name: <i>website admin</i>. Expiration: choose the longest allowed.</li>
+<li>Repository access: <b>Only select repositories</b> &rarr; <b>sountharajan-portfolio</b>.</li>
+<li>Permissions &rarr; Repository permissions &rarr; <b>Contents: Read and write</b>.</li>
+<li>Generate the token and paste it below.</li>
+</ol>
+<div class="fld"><label>GitHub token</label><input type="password" id="tok" placeholder="github_pat_..." autocomplete="off"></div>
+<label class="note"><input type="checkbox" id="rem" checked> Remember me on this device</label>
+<p><button class="ad-btn pri" id="loginBtn">Sign in</button></p>
+<p class="note" id="loginErr" style="color:#a01616"></p>
+</div>
+<div id="appView" style="display:none">
+<div class="ad-top"><div class="container"><h1>Site Admin</h1><a href="index.html" target="_blank">View site</a><button class="ad-btn" id="logout">Sign out</button><button class="ad-btn pri" id="save">Save changes</button></div></div>
+<div class="container"><div class="tabs" id="tabs"></div><div id="panel"></div>
+<p class="note">Saving publishes your changes to GitHub. The live site updates about a minute later.</p></div>
+</div>
+<div id="msg"></div>
+<script src="admin.js"></script>
+</body></html>

@@ -1,0 +1,509 @@
+{
+ "profile": {
+  "name": "Dr. Sountharrajan S",
+  "role": "Professor",
+  "role2": "PGP Co-Chair (PhD Admissions & Research)",
+  "dept": "Department of Computer Science and Engineering, Amrita School of Computing",
+  "dept_url": "https://www.amrita.edu/school/computing/",
+  "univ": "Amrita Vishwa Vidyapeetham, Chennai Campus, India",
+  "univ_url": "https://www.amrita.edu/",
+  "address": "Dr. Sountharrajan S\nDepartment of Computer Science and Engineering\nAmrita School of Computing\nAmrita Vishwa Vidyapeetham, Chennai Campus\nTamil Nadu, India"
+ },
+ "emails": [
+  {
+   "text": "s_sountharrajan@ch.amrita.edu"
+  },
+  {
+   "text": "sountharrajan@gmail.com"
+  }
+ ],
+ "links": [
+  {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/sountharrajan/"
+  },
+  {
+   "label": "Google Scholar",
+   "url": "https://scholar.google.com/citations?user=gk4bnj8AAAAJ&hl=en"
+  },
+  {
+   "label": "ORCID",
+   "url": "https://orcid.org/0000-0003-4248-3875"
+  },
+  {
+   "label": "Scopus",
+   "url": "https://www.scopus.com/authid/detail.uri?authorId=57192169178"
+  },
+  {
+   "label": "Amrita Profile",
+   "url": "https://www.amrita.edu/faculty/s-sountharrajan/"
+  }
+ ],
+ "bio": [
+  "I am a Professor of Computer Science and Engineering at Amrita Vishwa Vidyapeetham, Chennai Campus, with over 20 years of teaching and research experience in Artificial Intelligence, Data Science, Cloud Computing and Quantum Computing & Algorithms. I received my Ph.D. from Anna University, Chennai (2017).",
+  "I currently serve as PGP Co-Chair (PhD Admissions & Research) at the Amrita School of Computing. I have established laboratories, contributed to curricula in CSE, AI & ML, AI & DS, Cybersecurity & Digital Forensics, Integrated M.Tech in AI and Cybersecurity, and CSE (Quantum Computing), supported NBA accreditation (two cycles), IQAC and DSIR processes, and review for Springer and Elsevier journals."
+ ],
+ "stats": [
+  {
+   "value": "1142",
+   "label": "Citations"
+  },
+  {
+   "value": "18",
+   "label": "h-index"
+  },
+  {
+   "value": "33",
+   "label": "i10-index"
+  },
+  {
+   "value": "109+",
+   "label": "Scopus-indexed"
+  },
+  {
+   "value": "47",
+   "label": "Journal papers"
+  },
+  {
+   "value": "17",
+   "label": "Books & chapters"
+  }
+ ],
+ "education": [
+  {
+   "degree": "Ph.D.",
+   "institution": "Anna University, Chennai",
+   "year": "2017"
+  },
+  {
+   "degree": "M.E. Computer Science and Engineering",
+   "institution": "Government College of Technology, Coimbatore",
+   "year": "2010"
+  },
+  {
+   "degree": "B.E. Information Technology",
+   "institution": "Sona College of Technology",
+   "year": "2003"
+  }
+ ],
+ "positions": [
+  {
+   "position": "PGP Co-Chair (PhD Admissions & Research)",
+   "institution": "Amrita Vishwa Vidyapeetham, Chennai",
+   "period": "Mar 2026 – present"
+  },
+  {
+   "position": "Professor",
+   "institution": "Amrita Vishwa Vidyapeetham, Chennai",
+   "period": "2026 – present"
+  },
+  {
+   "position": "Chairperson, CSE / Cybersecurity / AI / AI&DS",
+   "institution": "Amrita Vishwa Vidyapeetham, Chennai",
+   "period": "Feb 2024 – Mar 2026"
+  },
+  {
+   "position": "Program Head, CSE",
+   "institution": "Amrita Vishwa Vidyapeetham, Chennai",
+   "period": "May 2022 – Feb 2024"
+  },
+  {
+   "position": "Associate Professor",
+   "institution": "Amrita Vishwa Vidyapeetham, Chennai",
+   "period": "2022 – 2025"
+  },
+  {
+   "position": "AI Division Head; Program Chair B.Tech CSE (AI & ML)",
+   "institution": "Vellore Institute of Technology, Bhopal",
+   "period": "2019 – 2022"
+  },
+  {
+   "position": "Associate Professor",
+   "institution": "Vellore Institute of Technology, Bhopal",
+   "period": "2018 – 2022"
+  },
+  {
+   "position": "Assistant Professor (Sl.G); Software Development Cell In-charge",
+   "institution": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "period": "2010 – 2018"
+  },
+  {
+   "position": "Assistant Professor",
+   "institution": "Dr Mahalingam College of Engineering and Technology, Pollachi",
+   "period": "2005 – 2008"
+  },
+  {
+   "position": "Assistant Professor",
+   "institution": "Sri Krishna College of Engineering and Technology, Coimbatore",
+   "period": "2004 – 2005"
+  }
+ ],
+ "memberships": [
+  "ACM Professional Member; IEEE Member",
+  "EMC Data Science Associate; EMC Cloud Infrastructure & Services Associate; EMC Information Storage Management Associate",
+  "NASSCOM Associate Analytics"
+ ],
+ "research_intro": "My research aims to build intelligent, secure and scalable computing systems, increasingly using quantum techniques.",
+ "areas": [
+  {
+   "title": "Quantum Computing & Algorithms",
+   "desc": "Quantum algorithms, quantum cryptography and annealing, post-quantum security, and quantum AI with HPC for industrial digital twins."
+  },
+  {
+   "title": "Artificial Intelligence & ML",
+   "desc": "Deep learning, multimodal fusion, vision transformers and LLM-based systems for sentiment analysis, fraud detection and text-to-3D synthesis."
+  },
+  {
+   "title": "Data Science & Analytics",
+   "desc": "Big data analytics, feature selection, metaheuristic optimization and high-utility itemset mining."
+  },
+  {
+   "title": "Healthcare & Biomedical AI",
+   "desc": "Alzheimer's classification, ECG and EEG analysis, emotion recognition and secure medical IoT."
+  },
+  {
+   "title": "Cloud, IoT & Security",
+   "desc": "Cloud automation, wireless sensor networks, intrusion detection, federated learning and blockchain for IoT."
+  },
+  {
+   "title": "Labs & Curriculum",
+   "desc": "High Performance Lab, Amrita Innovation Lab, Cloud and IoT Lab, and new programs in AI, Cybersecurity and Quantum Computing."
+  }
+ ],
+ "research_profile": "Highest impact factor 5.1 · 25+ Q1 publications · cumulative impact factor 86+ · 34 international conferences · 4 editorial notes · 8+ papers under review.",
+ "publications_intro": "Selected from 47 journal papers. Full lists are on Google Scholar, Scopus and ORCID.",
+ "publications": [
+  {
+   "text": "Vasudevan, N. and Sehar, S., 2026. OptiM-RoViT: A Robust Multimodal Sentiment Analysis Framework with Dynamic Fusion and Noise-Aware Vision Transformers.",
+   "venue": "Journal of Computational and Cognitive Engineering"
+  },
+  {
+   "text": "Jeny, F. and Sountharrajan, S., 2026. SemGen-3D: Decoupling Multi-View Deterministic Fusion and Implicit Neural Refinement for Semantically Structured Text-to-3D Synthesis.",
+   "venue": "IEEE Access"
+  },
+  {
+   "text": "Naveen, V. and Sountharrajan, S., 2025. A Lightweight Multimodal Framework with Dilated CNN Audio Modeling and SE-Enhanced MobileNetV2 for Real-Time Sentiment Analysis of Customer Product Reviews.",
+   "venue": "IEEE Access, 13, pp.217825–217845"
+  },
+  {
+   "text": "Anand Kumar, P. and Sountharrajan, S., 2025. Insurance claims estimation and fraud detection with optimized deep learning techniques.",
+   "venue": "Scientific Reports, 15(1), 27296"
+  },
+  {
+   "text": "Kumar, P.A. and Sountharrajan, S., 2025. YUNetLLMClaimReport: An Enhanced Automobile Insurance Fraud Detection and Automated Claim Report Generation using Large Language Models.",
+   "venue": "IEEE Access"
+  },
+  {
+   "text": "Karthiga, M., Suganya, E., Sountharrajan, S., et al., 2025. Optimized Alzheimer disorder classification with DACN-MFFN utilizing OBLDE-TDO enhanced deep neural network features.",
+   "venue": "Biomedical Signal Processing and Control, 106, 107729"
+  },
+  {
+   "text": "Karthiga, M., et al., 2024. Multimodal Fusion and Cutting-Edge AI-Based Smart Vending Machines for Electronic Component Management.",
+   "venue": "IEEE Access"
+  },
+  {
+   "text": "Kumar, G.S., Suganya, E., Sountharrajan, S., et al., 2025. SRADHO: statistical reduction approach with deep hyper optimization for disease classification using artificial intelligence.",
+   "venue": "Scientific Reports, 15(1), 1245"
+  },
+  {
+   "text": "Sonai, V., Bharathi, I., Uchimucthu, M., Sountharrajan, S. and Bavirisetti, D.P., 2024. CTLA: Compressed Table Look up Algorithm for Open Flow Switch.",
+   "venue": "IEEE Open Journal of the Computer Society"
+  },
+  {
+   "text": "Karthiga, M., Suganya, E., Sountharrajan, S., et al., 2024. EEG based smart emotion recognition using meta heuristic optimization and hybrid deep learning techniques.",
+   "venue": "Scientific Reports, 14(1), 30251"
+  },
+  {
+   "text": "Nivaashini, M., Suganya, E., Sountharrajan, S., et al., 2024. FEDDBN-IDS: federated deep belief network-based wireless network intrusion detection system.",
+   "venue": "EURASIP Journal on Information Security, 2024(1), 8"
+  },
+  {
+   "text": "Nitya Harshitha, T., Prabu, M., Suganya, E., Sountharrajan, S., et al., 2024. ProTect: a hybrid deep learning model for proactive detection of cyberbullying on social media.",
+   "venue": "Frontiers in Artificial Intelligence, 7, 1269366"
+  },
+  {
+   "text": "Sankarananth, S., Karthiga, M., Suganya, E., Sountharrajan, S. and Bavirisetti, D.P., 2023. AI-enabled metaheuristic optimization for predictive management of renewable energy production in smart grids.",
+   "venue": "Energy Reports, 10, pp.1299–1312"
+  },
+  {
+   "text": "Sountharrajan, S., Palaniraja, N., Suganya, E. and Karthiga, M., 2023. High-Utility Item collection Mining by utilizing Hybrid Dolphin Echolocation Along with Boolean Grey Wolf Optimization.",
+   "venue": "Journal of Ambient Intelligence and Humanized Computing. DOI:10.1007/s12652-022-04488-3"
+  },
+  {
+   "text": "Karthiga, M., Santhi, V. and Sountharrajan, S., 2022. Hybrid optimized convolutional neural network for efficient classification of ECG signals in healthcare monitoring.",
+   "venue": "Biomedical Signal Processing and Control, 76, 103731"
+  },
+  {
+   "text": "Sountharrajan, S. and Thangaraj, P., 2016. Optimized Feature Selection technique for automatic Classification of MRI Images for Alzheimer's Disease.",
+   "venue": "Journal of Medical Imaging and Health Informatics, 6, 2057–2062"
+  }
+ ],
+ "books_intro": "6 Scopus-indexed books and 11 book chapters. Book Series Editor, Cyber Space and Quantum Engineering (Wiley). One special issue edited; Fundamentals of Quantum Computing is in progress.",
+ "books": [
+  {
+   "title": "Quantum Cryptography and Annealing for Securing Industrial IoT",
+   "publisher": "Elsevier",
+   "url": "https://www.scopus.com/pages/publications/105033403470"
+  },
+  {
+   "title": "Adaptive AI in Sensor Informatics",
+   "publisher": "Elsevier",
+   "url": "https://www.scopus.com/pages/publications/105032990040"
+  },
+  {
+   "title": "Post-Quantum Cryptography and IoT Communications for Sustainable Urban Development",
+   "publisher": "IGI Global",
+   "url": "https://www.scopus.com/pages/publications/105023460199"
+  },
+  {
+   "title": "Applied Mathematical Modelling for Biomedical Robotics and Wearable Devices",
+   "publisher": "Elsevier",
+   "url": "https://www.scopus.com/pages/publications/105019748681"
+  },
+  {
+   "title": "Wearable Medical Device Security and Network Protection for Reliable Healthcare",
+   "publisher": "IGI Global",
+   "url": "https://www.scopus.com/pages/publications/105033994287"
+  },
+  {
+   "title": "Wireless Communication for Cybersecurity",
+   "publisher": "Wiley",
+   "url": "https://www.scopus.com/pages/publications/85178584313"
+  },
+  {
+   "title": "Prompt Engineering and Human-AI Interaction for Intelligent Healthcare",
+   "publisher": "Cambridge Scholars",
+   "url": "https://www.cambridgescholars.com/product/978-1-0364-6594-0/"
+  },
+  {
+   "title": "AI-enabled Sustainable Healthcare Demystifying Secure Quantum Blockchain",
+   "publisher": "Elsevier",
+   "url": "https://shop.elsevier.com/books/ai-enabled-sustainable-healthcare/nivaashini/978-0-443-33700-0"
+  },
+  {
+   "title": "Smart Forestry 5.0 for Powered AI Sustainable Environment and Climate",
+   "publisher": "Springer",
+   "url": "https://link.springer.com/book/10.1007/978-3-031-99086-1"
+  },
+  {
+   "title": "Quantum AI-Powered and HPC Applications for Sustainable Environment and Climate Change",
+   "publisher": "Springer",
+   "url": "https://link.springer.com/book/10.1007/978-3-032-15188-9"
+  }
+ ],
+ "courses_intro": "Undergraduate and postgraduate courses taught in core CSE, AI and quantum engineering:",
+ "courses": [
+  "Quantum Computing and Algorithms",
+  "Artificial Intelligence",
+  "Machine Learning",
+  "Data Science",
+  "Big Data Analytics",
+  "Cloud Computing",
+  "Database Management Systems",
+  "Data Mining and Data Warehousing",
+  "Computer Networks",
+  "Data Structures and Algorithms",
+  "Free Open-source Software",
+  "Programming Languages: C, C++, Java"
+ ],
+ "grants": [
+  {
+   "agency": "DST",
+   "title": "Compilation and Skill Analysis for IT Professionals",
+   "year": "2012–14",
+   "role": "Co-PI",
+   "status": "Completed"
+  },
+  {
+   "agency": "AICTE",
+   "title": "Two-week FDP on Data Science and Big Data Analytics",
+   "year": "2017–18",
+   "role": "—",
+   "status": "Completed"
+  },
+  {
+   "agency": "ICMR",
+   "title": "Workshop on Cybersecurity for Medical Devices and Healthcare",
+   "year": "2017–18",
+   "role": "—",
+   "status": "Completed"
+  },
+  {
+   "agency": "DRDO",
+   "title": "Seminar: AI for Cybersecurity Sustainable Development",
+   "year": "2023",
+   "role": "Coordinator",
+   "status": "Completed"
+  },
+  {
+   "agency": "ATAL",
+   "title": "FDP: AI for Next Generation Industrial Cyber Physical Systems",
+   "year": "2023",
+   "role": "Coordinator",
+   "status": "Completed"
+  },
+  {
+   "agency": "ATAL",
+   "title": "FDP: Quantum AI and HPC for Industrial Digital Twins Applications",
+   "year": "2024",
+   "role": "Coordinator",
+   "status": "Completed"
+  },
+  {
+   "agency": "Amrita Seed Money",
+   "title": "Adaptive Visio-Thermal Camouflage for Combat Vehicles and Soldiers using Printed Light Pixels",
+   "year": "2024",
+   "role": "Co-PI",
+   "status": "Ongoing"
+  },
+  {
+   "agency": "VAANI AICTE",
+   "title": "HPC and Quantum Technology for Next-Generation Smart Cities & Intelligent Mobility Applications",
+   "year": "2025",
+   "role": "Coordinator",
+   "status": "Ongoing"
+  }
+ ],
+ "labs": [
+  "Cloud Computing and IoT Laboratory (with C-DAC), Bannari Amman Institute of Technology, 2016",
+  "High Performance Lab and Amrita Innovation Lab, Amrita Chennai Campus",
+  "Centre of Excellence on Data Science and Big Data Analytics with DELL EMC (100 students trained)",
+  "Consultancy: Private Cloud Computing Lab for Consensus Technologies Pvt Ltd, Coimbatore (2016)"
+ ],
+ "students_intro": "Recognized Ph.D. supervisor at Anna University, VIT Bhopal and Amrita Vishwa Vidyapeetham. Scholars guided: 12, of whom 3 have completed.",
+ "students": [
+  {
+   "name": "N. Pazhani Raja",
+   "university": "VIT Bhopal",
+   "mode": "Full-time",
+   "status": "Completed (2022)"
+  },
+  {
+   "name": "Anand Kumar",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Completed (2026)"
+  },
+  {
+   "name": "Naveen",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Completed (2026)"
+  },
+  {
+   "name": "Kumar Ragav",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Comprehensive viva completed"
+  },
+  {
+   "name": "Charles",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Comprehensive viva completed"
+  },
+  {
+   "name": "Mohammad Fiaz",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Qualifying exam completed"
+  },
+  {
+   "name": "P. Fatima Jeny",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Comprehensive viva completed"
+  },
+  {
+   "name": "Mothe Rakesh",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Comprehensive viva completed"
+  },
+  {
+   "name": "Meenachi",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Comprehensive viva completed"
+  },
+  {
+   "name": "Venkata Lakshmi",
+   "university": "Amrita",
+   "mode": "Full-time",
+   "status": "Coursework completed"
+  },
+  {
+   "name": "Harini",
+   "university": "Amrita",
+   "mode": "Full-time",
+   "status": "Registered Jan 2026"
+  },
+  {
+   "name": "Anju Devi",
+   "university": "Amrita",
+   "mode": "Part-time",
+   "status": "Registered Jul 2026"
+  }
+ ],
+ "conferences": [
+  {
+   "text": "MIKE 2025, 10th Int. Conf. on Mining Intelligence and Knowledge Exploration, Dec 2025. Organizing Secretary and LNCS Editor.",
+   "url": "https://www.mike.org.in/2025"
+  },
+  {
+   "text": "DAL 2026, 4th Int. Conf. on Data Analytics and Learning, Dec 2026. Publicity Chair.",
+   "url": "https://iiits.ac.in/icdal2026/"
+  },
+  {
+   "text": "IAS, 15th Conf. on Information Assurance and Security. Organizing Chair.",
+   "url": "https://www.mirlabs.net/ias19/committees.php"
+  },
+  {
+   "text": "HIS 2019, 19th Conf. on Hybrid Intelligent Systems, Dec 2019. Organizing Chair.",
+   "url": "https://www.mirlabs.org/his19/committees.php"
+  }
+ ],
+ "talks": [
+  {
+   "date": "Feb 2026",
+   "topic": "Quantum Leap Bootcamp 2026",
+   "venue": "Amrita Vishwa Vidyapeetham, Amritapuri"
+  },
+  {
+   "date": "Jan 2026",
+   "topic": "Artificial Intelligence & Quantum Computing",
+   "venue": "Sanjivani University"
+  },
+  {
+   "date": "Jan 2026",
+   "topic": "TechKrithi 2026: Academia–Industry Tech Conclave",
+   "venue": "Kadi Sarva Vishwavidyalaya, Gandhinagar"
+  },
+  {
+   "date": "Dec 2025",
+   "topic": "STTP on Quantum Computing: Principles, Algorithms & Applications",
+   "venue": "GUJCOST / IEEE-SPS"
+  },
+  {
+   "date": "Nov 2025",
+   "topic": "Integrating Quantum Computing with Digital Twins for Precision Agriculture",
+   "venue": "Coimbatore Institute of Technology"
+  },
+  {
+   "date": "Apr 2025",
+   "topic": "Future of Human-AI Collaboration and Quantum based Smart Solutions",
+   "venue": "SIMATS"
+  },
+  {
+   "date": "Feb 2025",
+   "topic": "Fundamentals of Quantum Computing",
+   "venue": "SRM IST, Vadapalani"
+  },
+  {
+   "date": "Mar 2024",
+   "topic": "AI and ML in Material Science",
+   "venue": "IIT Madras and IGCAR"
+  }
+ ],
+ "talks_note": "36 guest lectures delivered since 2013."
+}

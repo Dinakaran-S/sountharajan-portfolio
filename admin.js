@@ -1,0 +1,103 @@
+(function(){
+const CFG={owner:'Dinakaran-S',repo:'sountharajan-portfolio',branch:'main',file:'content.json'};
+const API=`https://api.github.com/repos/${CFG.owner}/${CFG.repo}`;
+const $=id=>document.getElementById(id);
+let token=null,data=null,sha=null,tab=0,dirty=false;
+const status=['Completed','Ongoing'];
+const T=(k,label,t,extra)=>Object.assign({k,label,t:t||'text'},extra||{});
+const TABS=[
+{name:'Profile & Contact',f:[
+ {t:'obj',k:'profile',label:'Header details',fields:[T('name','Full name (with Dr.)'),T('role','Designation'),T('role2','Additional role'),T('dept','Department / School'),T('dept_url','Department link (URL)'),T('univ','University line'),T('univ_url','University link (URL)'),T('address','Postal address (one line per row)','area')]},
+ {t:'rows',k:'emails',label:'Email addresses',cols:[T('text','Email')],item:'Email'},
+ {t:'rows',k:'links',label:'Profile links (Scholar, ORCID...)',cols:[T('label','Label'),T('url','URL')],item:'Link'}]},
+{name:'Biography',f:[
+ {t:'strings',k:'bio',label:'Biography paragraphs'},
+ {t:'rows',k:'stats',label:'Numbers (citations, h-index...)',cols:[T('value','Value'),T('label','Label')],item:'Number'},
+ {t:'rows',k:'education',label:'Education',cols:[T('degree','Degree'),T('institution','Institution'),T('year','Year')],item:'Degree'},
+ {t:'rows',k:'positions',label:'Positions held',cols:[T('position','Position'),T('institution','Institution'),T('period','Period')],item:'Position'},
+ {t:'strings',k:'memberships',label:'Memberships & certifications'}]},
+{name:'Research',f:[
+ {t:'text',k:'research_intro',label:'Introduction'},
+ {t:'rows',k:'areas',label:'Research areas (shown as cards on the home page)',cols:[T('title','Title'),T('desc','Description','area')],item:'Area'},
+ {t:'text',k:'research_profile',label:'Research profile line'}]},
+{name:'Publications',f:[
+ {t:'text',k:'publications_intro',label:'Introduction'},
+ {t:'rows',k:'publications',label:'Journal papers',cols:[T('text','Authors, year, title','area'),T('venue','Journal / venue')],item:'Paper',top:true}]},
+{name:'Books',f:[
+ {t:'text',k:'books_intro',label:'Introduction'},
+ {t:'rows',k:'books',label:'Books',cols:[T('title','Title'),T('publisher','Publisher'),T('url','Link (URL)')],item:'Book',top:true}]},
+{name:'Courses',f:[
+ {t:'text',k:'courses_intro',label:'Introduction'},
+ {t:'strings',k:'courses',label:'Courses taught',single:true}]},
+{name:'Projects',f:[
+ {t:'rows',k:'grants',label:'Funded projects',cols:[T('agency','Agency'),T('title','Title','area'),T('year','Year'),T('role','Role'),T('status','Status','select',{opts:status})],item:'Project',top:true},
+ {t:'strings',k:'labs',label:'Laboratories & consultancy'}]},
+{name:'Students',f:[
+ {t:'text',k:'students_intro',label:'Introduction'},
+ {t:'rows',k:'students',label:'Ph.D. scholars',cols:[T('name','Name'),T('university','University'),T('mode','Mode'),T('status','Status')],item:'Scholar'}]},
+{name:'Events & Talks',f:[
+ {t:'rows',k:'conferences',label:'Conferences organized',cols:[T('text','Description','area'),T('url','Link (URL, optional)')],item:'Conference'},
+ {t:'rows',k:'talks',label:'Invited talks',cols:[T('date','Date'),T('topic','Topic'),T('venue','Venue')],item:'Talk',top:true},
+ {t:'text',k:'talks_note',label:'Note under talks'}]},
+{name:'Photo',photo:true}
+];
+function msg(t,err){const m=$('msg');m.textContent=t;m.className=err?'err':'';m.style.display='block';clearTimeout(msg.t);msg.t=setTimeout(()=>m.style.display='none',err?7000:3500)}
+function el(tag,attrs,kids){const e=document.createElement(tag);for(const k in attrs||{}){if(k==='on')for(const ev in attrs.on)e.addEventListener(ev,attrs.on[ev]);else if(k==='text')e.textContent=attrs[k];else e.setAttribute(k,attrs[k])}(kids||[]).forEach(c=>e.appendChild(c));return e}
+function input(spec,val,onch){let i;if(spec.t==='area')i=el('textarea');else if(spec.t==='select'){i=el('select',{},spec.opts.map(o=>el('option',{value:o,text:o})))}else i=el('input',{type:'text'});i.value=val==null?'':val;i.addEventListener('input',()=>{onch(i.value);dirty=true});if(spec.t==='select'&&!spec.opts.includes(val)&&val){i.appendChild(el('option',{value:val,text:val}));i.value=val}return i}
+function fld(spec,val,onch){return el('div',{class:'fld'},[el('label',{text:spec.label}),input(spec,val,onch)])}
+function renderBlock(b){
+ const box=el('div',{class:'blk'},[el('h3',{text:b.label})]);
+ if(b.t==='text'){box.appendChild(input({t:'area'},data[b.k],v=>data[b.k]=v))}
+ else if(b.t==='obj'){const o=data[b.k];b.fields.forEach(f=>box.appendChild(fld(f,o[f.k],v=>o[f.k]=v)))}
+ else{
+  const arr=data[b.k];
+  const redraw=()=>{renderPanel()};
+  const add=el('button',{class:'ad-btn pri',text:'+ Add '+(b.item||'item'),on:{click:()=>{arr[b.top?'unshift':'push'](b.t==='strings'?'':Object.fromEntries(b.cols.map(c=>[c.k,c.t==='select'?c.opts[0]:''])));dirty=true;redraw()}}});
+  box.appendChild(add);
+  arr.forEach((item,i)=>{
+   const row=el('div',{class:'row'});
+   if(b.t==='strings'){row.appendChild(input({t:b.single?'text':'area'},item,v=>arr[i]=v))}
+   else row.appendChild(el('div',{class:'grid'},b.cols.map(c=>fld(c,item[c.k],v=>item[c.k]=v))));
+   const mv=(d)=>{const j=i+d;if(j<0||j>=arr.length)return;[arr[i],arr[j]]=[arr[j],arr[i]];dirty=true;redraw()};
+   row.appendChild(el('div',{class:'acts'},[el('span',{text:'#'+(i+1)}),el('button',{class:'ad-btn sm',text:'↑ Up',on:{click:()=>mv(-1)}}),el('button',{class:'ad-btn sm',text:'↓ Down',on:{click:()=>mv(1)}}),el('button',{class:'ad-btn sm del',text:'Delete',on:{click:()=>{if(confirm('Delete this entry?')){arr.splice(i,1);dirty=true;redraw()}}}})]));
+   box.appendChild(row)});
+ }
+ return box}
+function renderPanel(){
+ const p=$('panel'),y=window.scrollY;p.innerHTML='';const t=TABS[tab];
+ if(t.photo){p.appendChild(photoBlock())}else t.f.forEach(b=>p.appendChild(renderBlock(b)));
+ window.scrollTo(0,y)}
+function renderTabs(){const t=$('tabs');t.innerHTML='';TABS.forEach((x,i)=>t.appendChild(el('button',{text:x.name,class:i===tab?'on':'',on:{click:()=>{tab=i;renderTabs();renderPanel()}}})))}
+function photoBlock(){
+ const f=el('input',{type:'file',accept:'image/png,image/jpeg'});const img=el('img',{src:'photo.png?'+Date.now(),style:'max-width:200px;border-radius:12px;display:block;margin:10px 0'});
+ const b=el('button',{class:'ad-btn pri',text:'Upload new photo',on:{click:async()=>{
+  const file=f.files[0];if(!file){msg('Choose a photo first',true);return}
+  if(file.size>2e6){msg('Photo is larger than 2 MB. Please use a smaller one.',true);return}
+  b.disabled=true;try{const buf=await file.arrayBuffer();let s='';new Uint8Array(buf).forEach(c=>s+=String.fromCharCode(c));
+   await putFile('photo.png',btoa(s),'Update profile photo');msg('Photo saved. It appears on the site in about a minute.');}catch(e){msg(e.message,true)}b.disabled=false}}});
+ return el('div',{class:'blk'},[el('h3',{text:'Profile photo'}),el('p',{class:'note',text:'Current photo:'}),img,f,el('p'),b])}
+/* GitHub API */
+async function gh(path,opt){const r=await fetch(API+path,Object.assign({headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json'}},opt));if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const err=new Error(r.status===401?'Token is invalid or expired.':r.status===403||r.status===404?'No permission. The token needs "Contents: Read and write" on this repository. ('+m+')':'GitHub error '+r.status+': '+m);err.status=r.status;throw err}return r.json()}
+const b64u=s=>btoa(unescape(encodeURIComponent(s)));
+const unb64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,''))));
+async function putFile(path,contentB64,message){let cur=null;try{cur=await gh('/contents/'+path+'?ref='+CFG.branch)}catch(e){if(e.status!==404)throw e}
+ const body={message,content:contentB64,branch:CFG.branch};if(cur&&cur.sha)body.sha=cur.sha;
+ return gh('/contents/'+path,{method:'PUT',body:JSON.stringify(body)})}
+async function load(){const r=await gh('/contents/'+CFG.file+'?ref='+CFG.branch);sha=r.sha;data=JSON.parse(unb64(r.content))}
+async function save(){const b=$('save');b.disabled=true;
+ try{const r=await gh('/contents/'+CFG.file+'?ref='+CFG.branch);const body={message:'Update website content via admin',content:b64u(JSON.stringify(data,null,1)),branch:CFG.branch,sha:r.sha};
+  const o=await gh('/contents/'+CFG.file,{method:'PUT',body:JSON.stringify(body)});sha=o.content.sha;dirty=false;msg('Saved. The live site updates in about a minute.')}
+ catch(e){msg('Could not save: '+e.message,true)}b.disabled=false}
+async function enter(t,remember){token=t;$('loginErr').textContent='';
+ try{const repo=await gh('');if(!(repo.permissions&&repo.permissions.push))throw new Error('This token cannot write to the repository.');await load();
+  if(remember)localStorage.setItem('adm_tok',t);else sessionStorage.setItem('adm_tok',t);
+  $('loginView').style.display='none';$('appView').style.display='block';renderTabs();renderPanel()}
+ catch(e){token=null;localStorage.removeItem('adm_tok');sessionStorage.removeItem('adm_tok');$('loginView').style.display='block';$('appView').style.display='none';$('loginErr').textContent=e.message}}
+$('loginBtn').addEventListener('click',()=>{const t=$('tok').value.trim();if(!t){$('loginErr').textContent='Paste your token first.';return}enter(t,$('rem').checked)});
+$('tok').addEventListener('keydown',e=>{if(e.key==='Enter')$('loginBtn').click()});
+$('save').addEventListener('click',save);
+$('logout').addEventListener('click',()=>{if(dirty&&!confirm('You have unsaved changes. Sign out anyway?'))return;localStorage.removeItem('adm_tok');sessionStorage.removeItem('adm_tok');location.reload()});
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+const saved=localStorage.getItem('adm_tok')||sessionStorage.getItem('adm_tok');
+if(saved)enter(saved,!!localStorage.getItem('adm_tok'));else $('loginView').style.display='block';
+})();
