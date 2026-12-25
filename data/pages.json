@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "index",
+  "label": "Home",
+  "h1": "Home",
+  "description": "Academic homepage of Dr. Sountharrajan S, Professor of Computer Science and Engineering at Amrita Vishwa Vidyapeetham, Chennai. Research in AI, Data Science, Cloud and Quantum Computing.",
+  "nav": null,
+  "icon": null
+ },
+ {
+  "slug": "biography",
+  "label": "Biography",
+  "h1": "Biography",
+  "description": "Biography, education, positions held and professional strengths of Dr. Sountharrajan S, Professor of CSE at Amrita Vishwa Vidyapeetham.",
+  "nav": "top",
+  "icon": "fa-file-text-o"
+ },
+ {
+  "slug": "research",
+  "label": "Research",
+  "h1": "Research",
+  "description": "Research areas of Dr. Sountharrajan S: quantum computing, artificial intelligence, data science, healthcare AI, cloud, IoT and security.",
+  "nav": "top",
+  "icon": "fa-flask"
+ },
+ {
+  "slug": "publications",
+  "label": "Publications",
+  "h1": "Publications",
+  "description": "Selected journal publications of Dr. Sountharrajan S in AI, quantum computing, data science and healthcare analytics.",
+  "nav": "top",
+  "icon": "fa-book"
+ },
+ {
+  "slug": "courses",
+  "label": "Courses & Lectures",
+  "h1": "Courses & Lectures",
+  "description": "Courses taught and guest lectures delivered by Dr. Sountharrajan S in computer science, AI and quantum computing.",
+  "nav": "top",
+  "icon": "fa-desktop"
+ },
+ {
+  "slug": "projects",
+  "label": "Projects",
+  "h1": "Projects",
+  "description": "Funded projects, laboratories and consultancy led by Dr. Sountharrajan S.",
+  "nav": "top",
+  "icon": "fa-gears"
+ },
+ {
+  "slug": "students",
+  "label": "Students",
+  "h1": "Students",
+  "description": "Ph.D. scholars supervised by Dr. Sountharrajan S at Amrita Vishwa Vidyapeetham and VIT Bhopal.",
+  "nav": "top",
+  "icon": "fa-users"
+ },
+ {
+  "slug": "events",
+  "label": "Events & Talks",
+  "h1": "Events & Talks",
+  "description": "Conferences, workshops, FDPs and invited talks organized or delivered by Dr. Sountharrajan S.",
+  "nav": "more",
+  "icon": null
+ },
+ {
+  "slug": "books",
+  "label": "Books",
+  "h1": "Books",
+  "description": "Books and book chapters authored or edited by Dr. Sountharrajan S with Elsevier, Springer, Wiley, IGI Global and Cambridge Scholars.",
+  "nav": "more",
+  "icon": null
+ }
+]

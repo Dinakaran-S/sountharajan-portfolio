@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#8c1c3d">
+<link rel="canonical" href="{{url}}">
+<meta property="og:type" content="website"><meta property="og:title" content="{{ogtitle}}"><meta property="og:description" content="{{description}}"><meta property="og:url" content="{{url}}"><meta property="og:image" content="{{base}}assets/photo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="preconnect" href="https://maxcdn.bootstrapcdn.com" crossorigin>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="/css/style.css?v={{ver}}"></head><body data-page="{{slug}}">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="navbar" aria-label="Main"><div class="container"><a class="brand" href="/">{{name}}</a>
+<button class="toggle" aria-controls="navbar" aria-expanded="false" onclick="var n=document.getElementById('navbar');var o=n.classList.toggle('show');this.setAttribute('aria-expanded',o)" aria-label="Toggle navigation"><i></i><i></i><i></i></button>
+{{nav}}</div></nav>
+{{body}}
+<footer><div class="container">&copy; {{year}} {{name}} &middot; {{affiliation}}</div></footer>
+<button id="top-btn" aria-label="Back to top">&uarr;</button>
+<script src="/js/render.js?v={{ver}}" defer></script><script src="/js/site.js?v={{ver}}" defer></script></body></html>
