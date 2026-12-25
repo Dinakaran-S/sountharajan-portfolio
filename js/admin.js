@@ -9,6 +9,8 @@ const TABS=[
 {name:'Profile & Contact',f:[
  {t:'obj',k:'profile',label:'Header details',fields:[T('name','Full name (with Dr.)'),T('role','Designation'),T('role2','Additional role'),T('dept','Department / School'),T('dept_url','Department link (URL)'),T('univ','University line'),T('univ_url','University link (URL)'),T('address','Postal address (one line per row)','area')]},
  {t:'text',k:'home_about',label:'Home page "About" text'},
+ {t:'text',k:'news_title',label:'News section heading'},
+ {t:'rows',k:'news',label:'Latest news on the home page (newest first)',cols:[T('date','Date'),T('text','News','area'),T('url','Link (URL, optional)')],item:'News item',top:true},
  {t:'rows',k:'emails',label:'Email addresses',cols:[T('text','Email')],item:'Email'},
  {t:'rows',k:'links',label:'Profile links (Scholar, ORCID...)',cols:[T('label','Label'),T('url','URL')],item:'Link'}]},
 {name:'Biography',f:[

@@ -141,3 +141,22 @@ h2.sec:after{display:none}
 .rowb{border-top:4px solid #8c1c3d}
 @media(max-width:700px){.stats div{border:0}.stats{grid-template-columns:repeat(2,1fr)}}
 @media print{.panel,.stats div,.hero{background:#fff!important;color:#000!important}.panel h3,.panel .big,.stats b,.hero .name,.hero .ctext{color:#000!important}}
+
+/* ---- News ---- */
+.nl{list-style:none;margin:0;padding:0}
+.nl li{display:flex;gap:18px;padding:12px 0;border-bottom:1px solid var(--line)}
+.nl .nd{flex:0 0 84px;font-weight:700;color:var(--accent);font-size:14px;padding-top:2px}
+@media(max-width:600px){.nl li{flex-direction:column;gap:2px}}
+/* ---- Dark mode ---- */
+.theme{display:flex;align-items:center;justify-content:center;padding:0;background:none;border:1px solid var(--line);border-radius:4px;width:36px;height:36px;margin:14px 0 14px 10px;cursor:pointer;color:var(--ink);font-size:16px;line-height:1}
+[data-theme=dark]{--ink:#f1e8ea;--text:#d8ccd0;--muted:#a99da2;--line:#3a2d33;--soft:#241a1f;--accent:#e0788f;--accent-d:#f1a3b5;--bg:#161115}
+[data-theme=dark] .navbar,[data-theme=dark] .dd ul,[data-theme=dark] .toggle,[data-theme=dark] #top-btn,[data-theme=dark] .table,[data-theme=dark] .stats,[data-theme=dark] .search input,[data-theme=dark] #navbar{background:#1e171c}
+[data-theme=dark] .table tbody tr:hover{background:#2a2026}
+[data-theme=dark] .btn{background:transparent}
+[data-theme=dark] .btn.dark{background:#8c1c3d;color:#fff}
+[data-theme=dark] .search input{border-color:#4a3b42;color:var(--text)}
+[data-theme=dark] .lb.ok{background:#17251d;color:#8fd1a8;border-color:#2c4a39}
+[data-theme=dark] .lb.go{background:#2a2312;color:#e8c36a;border-color:#52431c}
+[data-theme=dark] .circ,[data-theme=dark] .hero .logo a{border-color:#fff}
+[data-theme=dark] footer{background:#0f0b0e}
+[data-theme=dark] .table th{color:#fff}

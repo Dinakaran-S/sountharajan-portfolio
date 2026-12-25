@@ -6,6 +6,7 @@
 <link rel="canonical" href="{{url}}">
 <meta property="og:type" content="website"><meta property="og:title" content="{{ogtitle}}"><meta property="og:description" content="{{description}}"><meta property="og:url" content="{{url}}"><meta property="og:image" content="{{base}}assets/photo.png">
 <meta name="twitter:card" content="summary">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="preconnect" href="https://maxcdn.bootstrapcdn.com" crossorigin>
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
@@ -13,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <nav class="navbar" aria-label="Main"><div class="container"><a class="brand" href="/">{{name}}</a>
 <button class="toggle" aria-controls="navbar" aria-expanded="false" onclick="var n=document.getElementById('navbar');var o=n.classList.toggle('show');this.setAttribute('aria-expanded',o)" aria-label="Toggle navigation"><i></i><i></i><i></i></button>
-{{nav}}</div></nav>
+{{nav}}<button class="theme" id="theme-btn" type="button" aria-label="Switch between light and dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button></div></nav>
 {{body}}
 <footer><div class="container">&copy; {{year}} {{name}} &middot; {{affiliation}}</div></footer>
 <button id="top-btn" aria-label="Back to top">&uarr;</button>

@@ -26,3 +26,5 @@ fetch('/data/content.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.jso
 const bt=document.getElementById('top-btn');
 if(bt){addEventListener('scroll',()=>bt.classList.toggle('show',scrollY>600),{passive:true});bt.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}))}
 })();
+
+(function(){var b=document.getElementById('theme-btn');if(!b)return;b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('theme',d)}catch(e){}})})();

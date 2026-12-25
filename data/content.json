@@ -909,5 +909,28 @@
   "EMC Cloud Infrastructure and Services Associate, EMC Corporation",
   "Data Science Associate (Data Science and Big Data Analytics), Dell EMC",
   "Associate Analytics, NASSCOM"
- ]
+ ],
+ "news": [
+  {
+   "date": "Feb 2026",
+   "text": "Delivered the Quantum Leap Bootcamp 2026 at Amrita Vishwa Vidyapeetham, Amritapuri Campus.",
+   "url": ""
+  },
+  {
+   "date": "Jan 2026",
+   "text": "Invited talks on Artificial Intelligence and Quantum Computing at Sanjivani University and at TechKrithi-2026, Kadi Sarva Vishwavidyalaya.",
+   "url": ""
+  },
+  {
+   "date": "Dec 2025",
+   "text": "Organizing Secretary and LNCS Editor, MIKE 2025 (10th International Conference on Mining Intelligence and Knowledge Exploration).",
+   "url": "https://www.mike.org.in/2025"
+  },
+  {
+   "date": "Nov 2025",
+   "text": "AICTE-ATAL faculty development lecture on Quantum Computing with Digital Twins at Coimbatore Institute of Technology.",
+   "url": ""
+  }
+ ],
+ "news_title": "Latest News"
 }
