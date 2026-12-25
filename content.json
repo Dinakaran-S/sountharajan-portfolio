@@ -293,18 +293,78 @@
  ],
  "courses_intro": "Undergraduate and postgraduate courses taught in core CSE, AI and quantum engineering:",
  "courses": [
-  "Quantum Computing and Algorithms",
-  "Artificial Intelligence",
-  "Machine Learning",
-  "Data Science",
-  "Big Data Analytics",
-  "Cloud Computing",
-  "Database Management Systems",
-  "Data Mining and Data Warehousing",
-  "Computer Networks",
-  "Data Structures and Algorithms",
-  "Free Open-source Software",
-  "Programming Languages: C, C++, Java"
+  {
+   "title": "Quantum Computing and Algorithms",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Artificial Intelligence",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Machine Learning",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Data Science",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Big Data Analytics",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Cloud Computing",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Database Management Systems",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Data Mining and Data Warehousing",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Computer Networks",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Data Structures and Algorithms",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Free Open-source Software",
+   "level": "",
+   "url": "",
+   "platform": ""
+  },
+  {
+   "title": "Programming Languages: C, C++, Java",
+   "level": "",
+   "url": "",
+   "platform": ""
+  }
  ],
  "grants": [
   {
@@ -586,5 +646,268 @@
    "duration": "3 days",
    "date": "23–25 Sep 2025"
   }
+ ],
+ "lectures_intro": "Guest lectures, keynotes and training sessions delivered at institutions across India. Where a recording or slides are available on another platform, a link appears beside the lecture.",
+ "lecture_links": [],
+ "lectures": [
+  {
+   "topic": "Quantum Leap Bootcamp 2026",
+   "venue": "Amrita Vishwa Vidyapeetham, Amritapuri Campus",
+   "date": "27–28 Feb 2026",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Artificial Intelligence & Quantum Computing",
+   "venue": "Sanjivani University (Ministry of Education initiative)",
+   "date": "27.01.2026",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "TechKrithi–2026 | Academia–Industry Tech Conclave",
+   "venue": "Kadi Sarva Vishwavidyalaya, Gandhinagar (Ahmedabad)",
+   "date": "24.01.2026",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "STTP on Quantum Computing: Principles, Algorithms & Applications",
+   "venue": "GUJCOST-sponsored and IEEE-SPS",
+   "date": "31.12.2025",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "AICTE–ATAL Offline FDP: Integrating Quantum Computing with Digital Twins for Precision Agriculture: Innovations, Applications and Ethics",
+   "venue": "Coimbatore Institute of Technology (CIT), Coimbatore",
+   "date": "26.11.2025",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "The Future of Human-AI Collaboration and Quantum based Smart Solutions",
+   "venue": "Saveetha Institute of Medical and Technical Sciences (SIMATS)",
+   "date": "26.04.2025",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Fundamentals of Quantum Computing",
+   "venue": "SRM Institute of Science and Technology, Vadapalani Campus, Chennai",
+   "date": "14.02.2025",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "AI in Business Analytics",
+   "venue": "SA Engineering College",
+   "date": "15.07.2024",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "AI and ML in Material Science",
+   "venue": "IIT Madras and IGCAR, Chennai",
+   "date": "23.03.2024",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Artificial Intelligence in Virtual Reality",
+   "venue": "SNS College of Technology, Coimbatore",
+   "date": "22.09.2021",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Challenges and Opportunities in Artificial Intelligence",
+   "venue": "Sona College of Technology, Salem",
+   "date": "27.08.2021",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "ICCR Sponsored – Issues and Challenges in Artificial Intelligence",
+   "venue": "KPR Institute of Engineering and Technology, Coimbatore",
+   "date": "26.07.2021",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "AICTE STTP – Introduction Hadoop and Big Data Infrastructure",
+   "venue": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "date": "23.11.2019",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "AICTE STTP – Introduction to Numpy",
+   "venue": "Francis Xavier Engineering College, Tirunelveli",
+   "date": "13.11.2019",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Machine Learning in Hadoop – AICTE FDP – MARGADARSI Scheme",
+   "venue": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "date": "05.01.2019",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Art of Tinkering and use of Life Skills to serve the needs of the society",
+   "venue": "Kendriya Vidyalaya Higher Secondary School, Dibrugarh, Assam",
+   "date": "31.10.2018",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Industrial IoT and Cloud Computing",
+   "venue": "Vivekanandha Engineering College for Women, Tiruchengode",
+   "date": "08.04.2018",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Data Science and Big Data Analytics (AICTE Sponsored Workshop)",
+   "venue": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "date": "08.11.2017",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Hadoop – Installation Single / Multi node",
+   "venue": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "date": "06.09.2017",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Research Methodology",
+   "venue": "Mother Teresa Women's University, Kodaikanal",
+   "date": "30.10.2017",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Cloud Computing",
+   "venue": "Excel Engineering College, Erode",
+   "date": "06.07.2017",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "C++ – Object Oriented Programming",
+   "venue": "Excel Engineering College, Erode",
+   "date": "28.05.2017",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Cloud Computing – A Practical Approach",
+   "venue": "Sri Guru Engineering College, Coimbatore",
+   "date": "06.01.2017",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Hadoop and Open Nebula Technology",
+   "venue": "M P Nachimuthu M Jaganathan Engineering College, Erode",
+   "date": "09.09.2016",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Big Data Analytics",
+   "venue": "Hindusthan College of Technology, Coimbatore",
+   "date": "23.05.2016 & 24.05.2016",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Essential of Learning Trusty Skills in vision IT",
+   "venue": "Dhanalakshmi Srinivasan Engineering College, Trichy",
+   "date": "05.04.2016",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Hadoop and Cloud Computing",
+   "venue": "Vivekanandha Engineering College for Women, Tiruchengode",
+   "date": "22.02.2016",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Cloud Computing",
+   "venue": "Mother Teresa Women's University, Kodaikanal",
+   "date": "09.08.2015",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Open Nebula Installation",
+   "venue": "KSR College of Engineering, Thiruchengode, Erode",
+   "date": "08.12.2015",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Cloud Computing",
+   "venue": "The Institution of Engineers, India",
+   "date": "11.08.2014",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Recent Trends in Cloud Computing",
+   "venue": "Sona College of Technology, Salem",
+   "date": "28.04.2014",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Hadoop – Installation and Configuration – Single and Multi node Creation",
+   "venue": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "date": "01.03.2014",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Google App Scripting – Developing UI in App Script",
+   "venue": "Bannari Amman Institute of Technology, Sathyamangalam",
+   "date": "01.02.2014 & 26.02.2014",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Enterprise Application Integration: Case Study: Web Services and Enterprise Application Integration",
+   "venue": "CSI Chapter, Coimbatore",
+   "date": "06.07.2013",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Cloud Computing and Software as a Service",
+   "venue": "KSR College of Engineering, Thiruchengode, Erode",
+   "date": "29.05.2013",
+   "platform": "",
+   "url": ""
+  },
+  {
+   "topic": "Pre-face Cloud Computing; Cloud Virtualization; Hadoop Installation; Google App Engine",
+   "venue": "Nandha Engineering College, Perundurai, Erode",
+   "date": "16.08.2013",
+   "platform": "",
+   "url": ""
+  }
+ ],
+ "course_materials_intro": "Course notes, lecture videos and online-course links appear beside each course when available.",
+ "certifications": [
+  "EMC Information Storage and Management (ISM) Associate, EMC Corporation",
+  "EMC Cloud Infrastructure and Services Associate, EMC Corporation",
+  "Data Science Associate (Data Science and Big Data Analytics), Dell EMC",
+  "Associate Analytics, NASSCOM"
  ]
 }
