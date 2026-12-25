@@ -112,3 +112,32 @@ footer{background:var(--ink);color:#d9ccd0;padding:26px 0;margin-top:64px;text-a
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .navbar .brand{font-family:Georgia,serif;font-size:18px;font-weight:600;color:var(--ink);letter-spacing:.2px}.navbar .brand:hover{text-decoration:none;color:var(--accent)}
 @media(min-width:701px){.table td[data-label="Year"],.table td[data-label="Period"]{white-space:nowrap}}
+
+/* ===== colour restored: jewel-tone cards and tiles on the cream/maroon base ===== */
+.panel{border:0;color:#fff;border-top:0;box-shadow:0 6px 16px rgba(42,29,35,.14);position:relative;overflow:hidden}
+.panel:hover{box-shadow:0 12px 26px rgba(42,29,35,.22);transform:translateY(-3px);transition:transform .2s,box-shadow .2s}
+.panel h3{color:#fff}.panel .pb .big{color:rgba(255,255,255,.9)}
+.panel .ph:after{font-family:FontAwesome;position:absolute;right:16px;top:14px;font-size:40px;color:rgba(255,255,255,.16);line-height:1}
+.panel .ph{padding-right:64px}
+.panel1{background:linear-gradient(135deg,#6e1a3a,#9a2b52)}.panel1 .ph:after{content:"\f1b2"}
+.panel2{background:linear-gradient(135deg,#7a4e14,#a77a2c)}.panel2 .ph:after{content:"\f0c3"}
+.panel3{background:linear-gradient(135deg,#0f4c4a,#1d7771)}.panel3 .ph:after{content:"\f1c0"}
+.panel4{background:linear-gradient(135deg,#1c2f6e,#3555a8)}.panel4 .ph:after{content:"\f21e"}
+.panel5{background:linear-gradient(135deg,#43275f,#6a3f92)}.panel5 .ph:after{content:"\f0c2"}
+.panel6{background:linear-gradient(135deg,#7a3418,#a64f27)}.panel6 .ph:after{content:"\f085"}
+.panel .btn{background:#fff;color:#2a1d23;border-color:#fff}.panel .btn:hover{background:#2a1d23;color:#fff;border-color:#2a1d23}
+.stats{border:0;background:none;gap:10px}
+.stats div{border:0;border-radius:6px;color:rgba(255,255,255,.9)}
+.stats b{color:#fff}
+.stats div:nth-child(1){background:linear-gradient(135deg,#6e1a3a,#9a2b52)}.stats div:nth-child(2){background:linear-gradient(135deg,#7a4e14,#a77a2c)}.stats div:nth-child(3){background:linear-gradient(135deg,#0f4c4a,#1d7771)}.stats div:nth-child(4){background:linear-gradient(135deg,#1c2f6e,#3555a8)}.stats div:nth-child(5){background:linear-gradient(135deg,#43275f,#6a3f92)}.stats div:nth-child(6){background:linear-gradient(135deg,#7a3418,#a64f27)}
+.navbar{border-bottom:0;box-shadow:0 1px 0 var(--line)}
+.navbar:after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:linear-gradient(90deg,#8c1c3d,#a77a2c,#1d7771,#3555a8,#6a3f92,#8c1c3d)}
+.hero{background:linear-gradient(120deg,#2a1d23 0,#4a1a30 55%,#6e1a3a 100%);border-bottom:0}
+.hero .name,.hero .ctext{color:#fff}.hero .ctext:first-line{color:#e8c36a}.hero .ctext a{color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+.circ{border:3px solid #fff}
+.table th{background:linear-gradient(90deg,#2a1d23,#6e1a3a);color:#fff;border-bottom:0}
+h2{border-bottom:2px solid var(--line);position:relative}h2:after{content:"";position:absolute;left:0;bottom:-2px;width:72px;height:2px;background:linear-gradient(90deg,#8c1c3d,#1d7771)}
+h2.sec:after{display:none}
+.rowb{border-top:4px solid #8c1c3d}
+@media(max-width:700px){.stats div{border:0}.stats{grid-template-columns:repeat(2,1fr)}}
+@media print{.panel,.stats div,.hero{background:#fff!important;color:#000!important}.panel h3,.panel .big,.stats b,.hero .name,.hero .ctext{color:#000!important}}
