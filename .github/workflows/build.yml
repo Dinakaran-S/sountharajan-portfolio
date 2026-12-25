@@ -1,7 +1,7 @@
 name: Pre-render pages
 on:
   push:
-    paths: ['content.json']
+    paths: ['data/content.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: node build.js
+      - run: node scripts/build.js
       - name: Commit rebuilt pages
         run: |
           git config user.name "github-actions"
