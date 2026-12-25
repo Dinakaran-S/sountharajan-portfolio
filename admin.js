@@ -49,10 +49,6 @@ const TABS=[
  {t:'rows',k:'workshops',label:'Workshops & FDPs organized',cols:[T('title','Programme','area'),T('type','Type'),T('duration','Duration'),T('date','Date')],item:'Workshop',top:true},
  {t:'rows',k:'talks',label:'Invited talks',cols:[T('date','Date'),T('topic','Topic'),T('venue','Venue')],item:'Talk',top:true},
  {t:'text',k:'talks_note',label:'Note under talks'}]},
-{name:'Lectures',f:[
- {t:'text',k:'lectures_intro',label:'Introduction'},
- {t:'rows',k:'lecture_links',label:'Other platforms (YouTube, LinkedIn, SlideShare...)',cols:[T('label','Button text'),T('url','Link (URL)')],item:'Platform'},
- {t:'rows',k:'lectures',label:'Lectures (add the recording or slides link in the last two columns)',cols:[T('date','Date'),T('topic','Topic','area'),T('venue','Institution'),T('platform','Platform name'),T('url','Link (URL)')],item:'Lecture',top:true}]},
 {name:'Photo',photo:true}
 ];
 function upd(){const b=$('save');b.textContent=dirty?'Save changes ●':'Save changes';b.classList.toggle('dirty',dirty);const d=$('discard');if(d)d.style.display=dirty?'':'none'}

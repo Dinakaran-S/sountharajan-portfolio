@@ -3,7 +3,7 @@
 const fs=require('fs');
 const R=require('./render.js');
 const c=JSON.parse(fs.readFileSync('content.json','utf8'));
-const pages=['index','biography','research','publications','books','courses','projects','students','events','lectures'];
+const pages=['index','biography','research','publications','books','courses','projects','students','events'];
 const swap=(h,tag,inner)=>h.replace(new RegExp('<!--'+tag+'-->[\\s\\S]*?<!--/'+tag+'-->'),()=>'<!--'+tag+'-->'+inner+'<!--/'+tag+'-->');
 const ver=Date.now().toString().slice(0,-5);
 let changed=0;
