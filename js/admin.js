@@ -1,5 +1,5 @@
 (function(){
-const CFG={owner:'Dinakaran-S',repo:'sountharajan-portfolio',branch:'main',file:'content.json'};
+const CFG={owner:'Dinakaran-S',repo:'sountharajan-portfolio',branch:'main',file:'data/content.json'};
 const API=`https://api.github.com/repos/${CFG.owner}/${CFG.repo}`;
 const $=id=>document.getElementById(id);
 let token=null,data=null,sha=null,tab=0,dirty=false;
@@ -85,12 +85,12 @@ function renderPanel(){
  window.scrollTo(0,y)}
 function renderTabs(){const t=$('tabs');t.innerHTML='';TABS.forEach((x,i)=>t.appendChild(el('button',{text:x.name,class:i===tab?'on':'',on:{click:()=>{tab=i;renderTabs();renderPanel()}}})))}
 function photoBlock(){
- const f=el('input',{type:'file',accept:'image/png,image/jpeg'});const img=el('img',{src:'photo.png?'+Date.now(),style:'max-width:200px;border-radius:12px;display:block;margin:10px 0'});
+ const f=el('input',{type:'file',accept:'image/png,image/jpeg'});const img=el('img',{src:'assets/photo.png?'+Date.now(),style:'max-width:200px;border-radius:12px;display:block;margin:10px 0'});
  const b=el('button',{class:'ad-btn pri',text:'Upload new photo',on:{click:async()=>{
   const file=f.files[0];if(!file){msg('Choose a photo first',true);return}
   if(file.size>2e6){msg('Photo is larger than 2 MB. Please use a smaller one.',true);return}
   b.disabled=true;try{const buf=await file.arrayBuffer();let s='';new Uint8Array(buf).forEach(c=>s+=String.fromCharCode(c));
-   await putFile('photo.png',btoa(s),'Update profile photo');msg('Photo saved. It appears on the site in about a minute.');}catch(e){msg(e.message,true)}b.disabled=false}}});
+   await putFile('assets/photo.png',btoa(s),'Update profile photo');msg('Photo saved. It appears on the site in about a minute.');}catch(e){msg(e.message,true)}b.disabled=false}}});
  return el('div',{class:'blk'},[el('h3',{text:'Profile photo'}),el('p',{class:'note',text:'Current photo:'}),img,f,el('p'),b])}
 /* GitHub API */
 async function gh(path,opt){let r;try{r=await fetch(API+path,Object.assign({headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json'}},opt))}catch(x){throw new Error('Cannot reach GitHub. Check your internet connection and try again.')}if(!r.ok){let m='';try{m=(await r.json()).message}catch(e){}const err=new Error(r.status===401?'Token is invalid or expired.':r.status===403||r.status===404?'No permission. The token needs "Contents: Read and write" on this repository. ('+m+')':'GitHub error '+r.status+': '+m);err.status=r.status;throw err}return r.json()}

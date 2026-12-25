@@ -16,7 +16,7 @@ function enhance(c){
  s.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Person',name:p.name,jobTitle:p.role,affiliation:{'@type':'CollegeOrUniversity',name:p.univ},url:(c.site||{}).url,email:(c.emails[0]||{}).text,sameAs:c.links.map(l=>l.url),knowsAbout:['Artificial Intelligence','Data Science','Cloud Computing','Quantum Computing']});
  document.head.appendChild(s);
 }
-fetch('content.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{
+fetch('data/content.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{
  if(page==='index')document.getElementById('hero').innerHTML=R.hero(c);
  document.getElementById('app').innerHTML=R[page](c);
  document.title=document.querySelector('h1')&&page!=='index'?document.querySelector('h1').textContent+' | '+c.profile.name:c.profile.name+' | '+c.profile.role+', '+c.profile.univ.split(',')[0];
