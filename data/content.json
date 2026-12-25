@@ -932,5 +932,9 @@
    "url": ""
   }
  ],
- "news_title": "Latest News"
+ "news_title": "Latest News",
+ "gallery": [],
+ "gallery_intro": "Photographs from conferences, workshops and lectures.",
+ "contact_form_endpoint": "",
+ "contact_form_intro": "Send a message and it will reach Dr. Sountharrajan by email."
 }

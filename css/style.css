@@ -160,3 +160,30 @@ h2.sec:after{display:none}
 [data-theme=dark] .circ,[data-theme=dark] .hero .logo a{border-color:#fff}
 [data-theme=dark] footer{background:#0f0b0e}
 [data-theme=dark] .table th{color:#fff}
+
+/* ---- Year filter, contact form, gallery ---- */
+.search select{font:16px "Segoe UI",Arial,sans-serif;padding:10px 12px;border:1px solid #d5c9b6;border-radius:4px;background:#fff;color:var(--text);min-height:44px}
+.search .yl{font-weight:600;color:var(--ink)}
+.search input{min-height:44px}
+.pubs li[hidden]{display:none}
+.cform{margin-top:34px;max-width:640px}
+.cform .fl{margin:0 0 14px}
+.cform label{display:block;font-weight:600;color:var(--ink);margin-bottom:4px;font-size:15px}
+.cform input,.cform textarea{width:100%;font:16px "Segoe UI",Arial,sans-serif;padding:10px 12px;border:1px solid #d5c9b6;border-radius:4px;background:#fff;color:var(--text)}
+.cform .hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.cform .btn.dark{cursor:pointer;font-size:16px;padding:10px 22px;min-height:44px}
+.err{color:#a4161a}
+.gal{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.gal li{display:flex;flex-direction:column;gap:6px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;border:1px solid var(--line);display:block}
+.gal .gc{font-size:14px;color:var(--muted)}
+.lb-d{max-width:92vw;max-height:92vh;border:0;border-radius:6px;padding:12px;background:#1b1418;color:#eee}
+.lb-d::backdrop{background:rgba(0,0,0,.8)}
+.lb-d img{max-width:88vw;max-height:78vh;display:block;margin:auto}
+.lb-c{margin:8px 0 0;text-align:center;font-size:15px}
+.lb-x{position:absolute;right:8px;top:4px;background:none;border:0;color:#fff;font-size:30px;cursor:pointer;width:44px;height:44px}
+[data-theme=dark] .cform input,[data-theme=dark] .cform textarea,[data-theme=dark] .search select{background:#1e171c;border-color:#4a3b42;color:var(--text)}
+[data-theme=dark] .err{color:#ff8a8f}
+
+p.big a,p.meta a,.nl a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.nl .nd{flex:none}.search input{flex:1 1 100%;max-width:none;min-width:0}.search .yl{margin-left:0}.gal{grid-template-columns:repeat(2,1fr);gap:10px}}

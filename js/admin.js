@@ -10,6 +10,8 @@ const TABS=[
  {t:'obj',k:'profile',label:'Header details',fields:[T('name','Full name (with Dr.)'),T('role','Designation'),T('role2','Additional role'),T('dept','Department / School'),T('dept_url','Department link (URL)'),T('univ','University line'),T('univ_url','University link (URL)'),T('address','Postal address (one line per row)','area')]},
  {t:'text',k:'home_about',label:'Home page "About" text'},
  {t:'text',k:'news_title',label:'News section heading'},
+ {t:'text',k:'contact_form_intro',label:'Contact form: introduction'},
+ {t:'text',k:'contact_form_endpoint',label:'Contact form: Formspree address (e.g. https://formspree.io/f/abcdwxyz). Leave empty to open the visitor\'s email app instead.'},
  {t:'rows',k:'news',label:'Latest news on the home page (newest first)',cols:[T('date','Date'),T('text','News','area'),T('url','Link (URL, optional)')],item:'News item',top:true},
  {t:'rows',k:'emails',label:'Email addresses',cols:[T('text','Email')],item:'Email'},
  {t:'rows',k:'links',label:'Profile links (Scholar, ORCID...)',cols:[T('label','Label'),T('url','URL')],item:'Link'}]},
@@ -51,6 +53,9 @@ const TABS=[
  {t:'rows',k:'workshops',label:'Workshops & FDPs organized',cols:[T('title','Programme','area'),T('type','Type'),T('duration','Duration'),T('date','Date')],item:'Workshop',top:true},
  {t:'rows',k:'talks',label:'Invited talks',cols:[T('date','Date'),T('topic','Topic'),T('venue','Venue')],item:'Talk',top:true},
  {t:'text',k:'talks_note',label:'Note under talks'}]},
+{name:'Gallery',gallery:true,f:[
+ {t:'text',k:'gallery_intro',label:'Gallery introduction'},
+ {t:'rows',k:'gallery',label:'Photos shown on the Events page (caption also acts as the image description)',cols:[T('src','Image path'),T('caption','Caption','area')],item:'Photo'}]},
 {name:'Photo',photo:true}
 ];
 function upd(){const b=$('save');b.textContent=dirty?'Save changes ●':'Save changes';b.classList.toggle('dirty',dirty);const d=$('discard');if(d)d.style.display=dirty?'':'none'}
@@ -83,9 +88,24 @@ function renderBlock(b){
  return box}
 function renderPanel(){
  const p=$('panel'),y=window.scrollY;p.innerHTML='';const t=TABS[tab];
- if(t.photo){p.appendChild(photoBlock())}else t.f.forEach(b=>p.appendChild(renderBlock(b)));
+ if(t.photo){p.appendChild(photoBlock())}else{if(t.gallery)p.appendChild(galleryUpload());t.f.forEach(b=>p.appendChild(renderBlock(b)))}
  window.scrollTo(0,y)}
 function renderTabs(){const t=$('tabs');t.innerHTML='';TABS.forEach((x,i)=>t.appendChild(el('button',{text:x.name,class:i===tab?'on':'',on:{click:()=>{tab=i;renderTabs();renderPanel()}}})))}
+function galleryUpload(){
+ const f=el('input',{type:'file',accept:'image/png,image/jpeg,image/webp',multiple:'multiple','aria-label':'Choose photos'});
+ const b=el('button',{class:'ad-btn pri',text:'Upload photos',on:{click:async()=>{
+  if(!f.files.length){msg('Choose one or more photos first',true);return}
+  b.disabled=true;let n=0;
+  try{for(const file of f.files){
+    const bmp=await createImageBitmap(file);const sc=Math.min(1,1600/Math.max(bmp.width,bmp.height));
+    const cv=document.createElement('canvas');cv.width=Math.round(bmp.width*sc);cv.height=Math.round(bmp.height*sc);cv.getContext('2d').drawImage(bmp,0,0,cv.width,cv.height);
+    const b64=cv.toDataURL('image/jpeg',0.85).split(',')[1];
+    const name=Date.now()+'-'+file.name.replace(/\.[^.]+$/,'').replace(/[^a-z0-9]+/gi,'-').toLowerCase().slice(0,40)+'.jpg';
+    await putFile('assets/gallery/'+name,b64,'Add gallery photo');
+    data.gallery.unshift({src:'/assets/gallery/'+name,caption:''});n++}
+   dirty=true;upd();renderPanel();msg(n+' photo(s) uploaded. Add a caption to each one, then press Save changes.')}
+  catch(e){msg('Upload failed: '+e.message,true)}b.disabled=false}}});
+ return el('div',{class:'blk'},[el('h3',{text:'Upload photos'}),el('p',{class:'note',text:'Photos are resized automatically. After uploading, give each photo a caption below and press Save changes so it appears on the site.'}),f,el('p'),b])}
 function photoBlock(){
  const f=el('input',{type:'file',accept:'image/png,image/jpeg'});const img=el('img',{src:'assets/photo.png?'+Date.now(),style:'max-width:200px;border-radius:12px;display:block;margin:10px 0'});
  const b=el('button',{class:'ad-btn pri',text:'Upload new photo',on:{click:async()=>{
