@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Sitemap: https://dinakaran-s.github.io/sountharajan-portfolio/sitemap.xml
+Sitemap: https://sountharajan-portfolio.vercel.app/sitemap.xml
